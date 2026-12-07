@@ -640,7 +640,7 @@ function applyLang(lang) {
   LANG = lang === 'zh' ? 'zh' : 'en';
   document.documentElement.lang = LANG === 'en' ? 'en' : 'zh-CN';
   document.title = LANG === 'en'
-    ? 'Multidimensional Analysis Studio A Modern Tool for MDA'
+    ? 'Multidimensional Analysis Studio (MA Studio) A Modern Tool for MDA'
     : 'MA Studio — 多维分析，做得像样';
   document.querySelectorAll('[data-zh]').forEach((el) => {
     const v = el.getAttribute('data-' + LANG);
