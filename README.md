@@ -2,7 +2,7 @@
 
 <img src="docs/images/icon.png" width="120" alt="MA Studio" />
 
-# MA Studio
+# MA Studio (Multidimensional Analysis Studio)
 
 **A native desktop implementation of Biber's Multidimensional Analysis — macOS and Windows**
 
