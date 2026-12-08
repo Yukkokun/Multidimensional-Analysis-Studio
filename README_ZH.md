@@ -6,6 +6,8 @@
 
 **Biber 多维分析（Multidimensional Analysis）的原生桌面实现 · macOS 与 Windows By Michael L.**
 
+**官方网址: https://mastudio.indevs.in/**
+
 <sub>词性标注 → 统计 67 个语言特征 → 换算 z 分数 → 合成六个维度 → 判定文本类型</sub>
 
 [English](README.md) · **简体中文**
