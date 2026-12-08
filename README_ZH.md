@@ -4,7 +4,7 @@
 
 # MA Studio
 
-**Biber 多维分析（Multidimensional Analysis）的原生桌面实现 · macOS 与 Windows**
+**Biber 多维分析（Multidimensional Analysis）的原生桌面实现 · macOS 与 Windows By Michael L.**
 
 <sub>词性标注 → 统计 67 个语言特征 → 换算 z 分数 → 合成六个维度 → 判定文本类型</sub>
 
@@ -203,3 +203,5 @@ Stanford tagger 等）各自的许可见 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-N
 - **Nunito** —— 界面字体（SIL Open Font License 1.1）
 
 本项目与原版 MAT、Stanford Tagger 的作者无隶属关系，也不由他们提供任何担保。
+
+本项目由Michael L.(Yukkokun)参与开发与维护
