@@ -4,7 +4,7 @@
 
 # MA Studio (Multidimensional Analysis Studio)
 
-**A native desktop implementation of Biber's Multidimensional Analysis — macOS and Windows**
+**A native desktop implementation of Biber's Multidimensional Analysis — macOS and Windows by Michael L.**
 
 <sub>Tag parts of speech → count 67 linguistic features → convert to z-scores → combine into six dimensions → identify the text type</sub>
 
@@ -236,3 +236,5 @@ the Stanford tagger, …) are covered in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-N
 - **Nunito** — the UI typeface (SIL Open Font License 1.1)
 
 This project is not affiliated with, or endorsed by, the authors of MAT or the Stanford Tagger.
+
+This project is developed and maintained by Michael L. (Yukkokun)
